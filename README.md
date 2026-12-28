@@ -223,6 +223,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://www.freeflickfootball.com](https://www.freeflickfootball.com) :  A browser-based fooseball or street soccer game where you control a player to flick the ball against an AI opponent. ⚽
 * [https://fitmentnorth.com](https://fitmentnorth.com/) : Free wheel offset and tyre size calculator. Compare two setups and see poke, inner clearance and speedo error in millimetres. :free:
 * [https://foodindex.co](https://foodindex.co/) : Search a product, ingredient, additive or supplement. Straight answers on allergens, diets and E-numbers, backed by real data and cited evidence. Includes a free recipe nutrition calculator: type ingredients in plain language, get calories, protein and other macros per serving. :free:
+* [https://farside.earth/go](https://farside.earth/go/) : Map of every country with a direct flight from your city, sorted by what your passport needs to enter. Free, no sign-up. :free:
 
 
 ## G :
